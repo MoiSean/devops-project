@@ -181,7 +181,9 @@ resource "aws_instance" "my-ec2" {
       "docker --version",
 
       # Install SonarQube (as container)
-      "docker run -d --name sonar -p 9000:9000 sonarqube:lts-community",
+      "docker run -d --name sonar -p 9000:9000 sonarqube:latest",
+
+      #"docker run -d --name sonar -p 9000:9000 sonarqube:lts-community",
 
       # Install Trivy
       # Ref: https://aquasecurity.github.io/trivy/v0.18.3/installation/
